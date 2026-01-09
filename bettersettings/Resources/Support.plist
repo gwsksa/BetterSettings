@@ -25,7 +25,6 @@
 				<key>devSubtitle</key>
 				<string>Developer</string>
 			</dict>
-
 			<dict>
 				<key>cell</key>
 				<string>PSGroupCell</string>
@@ -50,7 +49,7 @@
 				<key>cell</key>
 				<string>PSLinkCell</string>
 				<key>mailto</key>
-				<string>mailto:mmidnightchips@gmail.com?subject=BetterSettings%20v0.0.1</string>
+				<string>mailto:midnightchips@gmail.com?subject=BetterSettings%20v0.0.1</string>
 				<key>label</key>
 				<string>Email Support</string>
 			</dict>
@@ -72,14 +71,24 @@
 			</dict>
 
 			<dict>
-				<key>action</key>
-				<string>openInBrowser:</string>
 				<key>cell</key>
 				<string>PSLinkCell</string>
-				<key>url</key>
-				<string>https://twitter.com/midnightchip</string>
-				<key>label</key>
+				<key>cellClass</key>
+				<string>CSPDeveloperCell</string>
+				<key>action</key>
+				<string>openInBrowser:</string>
+				<key>username</key>
+				<string>MidnightChip</string>
+				<key>provider</key>
+				<string>1</string>
+				<key>height</key>
+				<string>81</string>
+				<key>devName</key>
+				<string></string>
+				<key>devTitle</key>
 				<string>@MidnightChip</string>
+				<key>devSubtitle</key>
+				<string></string>
 			</dict>
 
 			<dict>
@@ -94,7 +103,14 @@
 				<key>label</key>
 				<string>Buy Me A Coke</string>
 			</dict>
-
+			<dict>
+				<key>cell</key>
+				<string>PSGroupCell</string>
+				<key>footerText</key>
+				<string>MidnightChips © 2018</string>
+				<key>footerAlignment</key>
+				<integer>1</integer>
+			</dict>
 		</array>
 		<key>title</key>
 		<string>Contact Me</string>
